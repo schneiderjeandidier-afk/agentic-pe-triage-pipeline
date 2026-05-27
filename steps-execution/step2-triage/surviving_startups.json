@@ -1,0 +1,38 @@
+[
+  {
+    "location": "London",
+    "name": "AcmeSaaS",
+    "description": "An AI-driven low-code platform designed to automate enterprise B2B sales workflows and CRM data enrichment. Integrates with Salesforce and HubSpot.",
+    "tags": "B2B SaaS, Artificial Intelligence, Automation"
+  },
+  {
+    "location": "Berlin",
+    "name": "NovaFusion",
+    "description": "A deeptech spin-off constructing modular fusion neutron systems for nuclear medicine diagnostics and high-barrier industrial testing.",
+    "tags": "DeepTech, MedTech, Nuclear Medicine"
+  },
+  {
+    "location": "New York",
+    "name": "CloudScale",
+    "description": "A DevOps SaaS platform that dynamically tracks and optimizes multi-cloud infrastructure and OpenAI API expenditure.",
+    "tags": "DevOps, B2B SaaS, Cloud Infrastructure"
+  },
+  {
+    "location": "Vienna",
+    "name": "BioTherapeutics",
+    "description": "A research spin-off developing next-generation epigenetic cancer therapies targeting blood cancer cells with reduced patient toxicity.",
+    "tags": "BioTech, MedTech, Life Science"
+  },
+  {
+    "location": "Austin",
+    "name": "ShieldCyber",
+    "description": "A next-generation cybersecurity mesh network preventing DDoS attacks and data leaks on edge Kubernetes clusters.",
+    "tags": "CyberSecurity, DevOps, B2B SaaS"
+  },
+  {
+    "location": "Munich",
+    "name": "DeltaRobotics",
+    "description": "Modular AI-driven safety software and LiDAR navigation layers for construction robots addressing construction labor shortages.",
+    "tags": "Robotics, DeepTech, Automation"
+  }
+]

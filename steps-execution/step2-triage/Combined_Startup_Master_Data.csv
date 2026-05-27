@@ -1,0 +1,11 @@
+Location,Name,Description,Tags
+London,AcmeSaaS,An AI-driven low-code platform designed to automate enterprise B2B sales workflows and CRM data enrichment. Integrates with Salesforce and HubSpot.,"B2B SaaS, Artificial Intelligence, Automation"
+Berlin,NovaFusion,A deeptech spin-off constructing modular fusion neutron systems for nuclear medicine diagnostics and high-barrier industrial testing.,"DeepTech, MedTech, Nuclear Medicine"
+New York,CloudScale,A DevOps SaaS platform that dynamically tracks and optimizes multi-cloud infrastructure and OpenAI API expenditure.,"DevOps, B2B SaaS, Cloud Infrastructure"
+Paris,SweetTreats,A local premium ice cream shop and retail confectionery brand selling handmade organic energy treats to physical storefronts.,"B2C, Lifestyle, Food, Local Services"
+Munich,ApexConsulting,An customized IT engineering agency offering custom website design and outsourced software consulting services for local businesses.,"Consulting, Services, IT Agency"
+Vienna,BioTherapeutics,A research spin-off developing next-generation epigenetic cancer therapies targeting blood cancer cells with reduced patient toxicity.,"BioTech, MedTech, Life Science"
+San Francisco,IndustrialRecycle,A heavy industrial plant processing and recycling scrap commercial tires in remote manufacturing facilities.,"CapEx, Heavy Manufacturing, Recycling"
+Austin,ShieldCyber,A next-generation cybersecurity mesh network preventing DDoS attacks and data leaks on edge Kubernetes clusters.,"CyberSecurity, DevOps, B2B SaaS"
+Boston,FitApp,A consumer-focused lifestyle app helping marathon runners log workout routines and find gym memberships.,"B2C, Lifestyle, Marathon, Fitness"
+Munich,DeltaRobotics,Modular AI-driven safety software and LiDAR navigation layers for construction robots addressing construction labor shortages.,"Robotics, DeepTech, Automation"

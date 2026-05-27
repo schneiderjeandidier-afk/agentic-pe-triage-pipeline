@@ -1,0 +1,49 @@
+{
+  "fundName": "Genesis Ventures (Generic Template)",
+  "strategicThesis": "To invest in early-stage, scalable digital B2B solutions, Deep Tech, and AI-native applications that demonstrate robust enterprise software architecture, proprietary intellectual property (IP), or high-value workflow automation, while strictly excluding low-margin consumer services, agency/consulting models, and heavy CapEx physical operations.",
+  "targetSectors": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "B2B SaaS",
+    "DeepTech",
+    "DevOps",
+    "CyberSecurity",
+    "Enterprise Software",
+    "Industrial Tech",
+    "Robotics",
+    "Automation",
+    "MedTech",
+    "BioTech",
+    "CleanTech"
+  ],
+  "exclusionKeywords": [
+    "B2C",
+    "Lifestyle",
+    "Consumer Products",
+    "Food",
+    "Gym",
+    "Agency",
+    "Consulting",
+    "Beauty Salon",
+    "E-Commerce Shop",
+    "Driving School",
+    "Local Services",
+    "Heavy Manufacturing",
+    "CapEx",
+    "Physical Plant"
+  ],
+  "requiredMetrics": {
+    "stage": [
+      "Pre-Seed",
+      "Seed",
+      "Series A"
+    ],
+    "businessModel": [
+      "B2B SaaS",
+      "Enterprise Software",
+      "Deep Tech Licensing",
+      "Industrial B2B Automation"
+    ],
+    "minimumTraction": "Demonstrated proprietary IP, developer interest, or initial pilot B2B contracts."
+  }
+}

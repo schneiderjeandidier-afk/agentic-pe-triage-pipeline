@@ -1,0 +1,92 @@
+[
+  {
+    "location": "London",
+    "name": "AcmeSaaS",
+    "description": "An AI-driven low-code platform designed to automate enterprise B2B sales workflows and CRM data enrichment. Integrates with Salesforce and HubSpot.",
+    "tags": "B2B SaaS, Artificial Intelligence, Automation",
+    "evaluation": {
+      "score": 95,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (Artificial Intelligence, B2B SaaS, Automation).",
+      "qualitativeQueries": [
+        "Verify if AcmeSaaS is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  },
+  {
+    "location": "Austin",
+    "name": "ShieldCyber",
+    "description": "A next-generation cybersecurity mesh network preventing DDoS attacks and data leaks on edge Kubernetes clusters.",
+    "tags": "CyberSecurity, DevOps, B2B SaaS",
+    "evaluation": {
+      "score": 95,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (B2B SaaS, DevOps, CyberSecurity).",
+      "qualitativeQueries": [
+        "Verify if ShieldCyber is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  },
+  {
+    "location": "Munich",
+    "name": "DeltaRobotics",
+    "description": "Modular AI-driven safety software and LiDAR navigation layers for construction robots addressing construction labor shortages.",
+    "tags": "Robotics, DeepTech, Automation",
+    "evaluation": {
+      "score": 95,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (DeepTech, Robotics, Automation).",
+      "qualitativeQueries": [
+        "Verify if DeltaRobotics is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  },
+  {
+    "location": "Berlin",
+    "name": "NovaFusion",
+    "description": "A deeptech spin-off constructing modular fusion neutron systems for nuclear medicine diagnostics and high-barrier industrial testing.",
+    "tags": "DeepTech, MedTech, Nuclear Medicine",
+    "evaluation": {
+      "score": 80,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (DeepTech, MedTech).",
+      "qualitativeQueries": [
+        "Verify if NovaFusion is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  },
+  {
+    "location": "New York",
+    "name": "CloudScale",
+    "description": "A DevOps SaaS platform that dynamically tracks and optimizes multi-cloud infrastructure and OpenAI API expenditure.",
+    "tags": "DevOps, B2B SaaS, Cloud Infrastructure",
+    "evaluation": {
+      "score": 80,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (B2B SaaS, DevOps).",
+      "qualitativeQueries": [
+        "Verify if CloudScale is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  },
+  {
+    "location": "Vienna",
+    "name": "BioTherapeutics",
+    "description": "A research spin-off developing next-generation epigenetic cancer therapies targeting blood cancer cells with reduced patient toxicity.",
+    "tags": "BioTech, MedTech, Life Science",
+    "evaluation": {
+      "score": 80,
+      "decision": "YES",
+      "thesisFitExplanation": "Strategic alignment with B2B digital scale and Deep Tech thesis. Solid target sectors matched (MedTech, BioTech).",
+      "qualitativeQueries": [
+        "Verify if BioTherapeutics is predominantly B2B or B2C.",
+        "Confirm if the product relies on proprietary technology."
+      ]
+    }
+  }
+]

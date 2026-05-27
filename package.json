@@ -1,0 +1,11 @@
+{
+  "name": "agentic-pe-triage-pipeline",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An open-source, multi-stage Agentic Deal-Flow Triage & Investment Ranking Pipeline for PE/VC funds",
+  "scripts": {
+    "triage": "node src/run_triage.js",
+    "rank": "node src/run_ranking.js",
+    "research": "node src/run_deep_research.js"
+  }
+}
